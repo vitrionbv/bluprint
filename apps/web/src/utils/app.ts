@@ -2,7 +2,7 @@ import { runtimeEnv } from './runtimeEnv';
 
 // The product name. Screens show the instance's (`useBrand`), which is this one unless a
 // build gives its own. It is defined once, so a rebrand is one edit.
-export const APP_NAME = "It's a Plan";
+export const APP_NAME = 'Bluprint';
 
 // The product site. The product mark on the public share pages links to it.
 export const APP_SITE_URL = 'https://itsaplan.dev/';

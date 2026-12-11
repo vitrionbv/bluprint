@@ -1,8 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
-  <rect width="32" height="32" rx="7" fill="#08090a"/>
-  <g transform="translate(4 4) scale(0.75)" fill="none">
-    <rect x="13" y="14.3" width="6" height="3.4" rx="1.7" fill="#fbfbfa" opacity="0.4"/>
-    <circle cx="9.5" cy="16" r="6" fill="#fbfbfa"/>
-    <rect x="17" y="10.5" width="11" height="11" rx="3.4" stroke="#fbfbfa" stroke-width="3"/>
+<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" rx="112" fill="#2563eb"/>
+  <g stroke="#ffffff" stroke-width="2" opacity="0.14"><path d="M32 0v512M64 0v512M96 0v512M128 0v512M160 0v512M192 0v512M224 0v512M256 0v512M288 0v512M320 0v512M352 0v512M384 0v512M416 0v512M448 0v512M480 0v512M0 32h512M0 64h512M0 96h512M0 128h512M0 160h512M0 192h512M0 224h512M0 256h512M0 288h512M0 320h512M0 352h512M0 384h512M0 416h512M0 448h512M0 480h512"/></g>
+  <g transform="translate(256 256) scale(9) translate(-16 -16)" fill="none" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke-width="0.6" opacity="0.45"><path d="M9.5 3v26M16 3v26M22.5 3v26M3 9.5h26M3 16h26M3 22.5h26"/></g>
+    <rect x="3" y="3" width="26" height="26" rx="5" stroke-width="1.6"/>
+    <path d="M11.4 9.5V22.5H17.4A3.25 3.25 0 0 0 17.4 16H11.4M11.4 16H16.7A3.25 3.25 0 0 0 16.7 9.5H11.4" stroke-width="2.4"/>
   </g>
 </svg>

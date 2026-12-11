@@ -141,7 +141,7 @@ export const app = new Elysia()
           },
           documentation: {
             info: {
-              title: "It's a Plan API",
+              title: 'Bluprint API',
               version: pkg.version,
               description: apiDescription,
             },
@@ -402,7 +402,7 @@ export const app = new Elysia()
     },
   })
   // Root doubles as the liveness/health endpoint.
-  .get('/', () => ({ name: "It's a Plan api", status: 'ok' }), {
+  .get('/', () => ({ name: 'Bluprint api', status: 'ok' }), {
     detail: {
       tags: ['System'],
       summary: 'Check that the api is up',
