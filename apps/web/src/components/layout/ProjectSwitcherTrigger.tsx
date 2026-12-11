@@ -20,7 +20,7 @@ export default function ProjectSwitcherTrigger({
       title={current ? `${current.name} (${current.key}) · ${current.teamName}` : t('projects')}
       className="data-[state=open]:bg-sidebar-accent data-[state=open]:text-sidebar-accent-foreground"
     >
-      {brand.mark && <BrandMark className="size-9! shrink-0 text-sidebar-foreground" />}
+      {brand.mark && <BrandMark className="size-9! shrink-0 text-primary" />}
       <div className="grid min-w-0 flex-1 gap-1 text-start text-sm leading-tight">
         <span dir="auto" className="truncate font-semibold tracking-tight">
           {current?.name ?? (empty ? t('noProjects') : t('projects'))}

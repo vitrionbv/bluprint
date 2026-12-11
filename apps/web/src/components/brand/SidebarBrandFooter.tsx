@@ -48,7 +48,7 @@ export default function SidebarBrandFooter() {
       title={t('replay')}
       className="shrink-0 rounded-md transition-opacity hover:opacity-80 focus-visible:ring-2 focus-visible:ring-sidebar-ring focus-visible:outline-hidden"
     >
-      <BrandMark className="size-9 text-sidebar-foreground" />
+      <BrandMark className="size-9 text-primary" />
     </button>
   );
 
